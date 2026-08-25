@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CYS101 • Cyber Journey</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="cysSplash" class="cys-splash" aria-label="CYS101 loading">
+  <div class="cys-splash-grid"></div>
+  <div class="cys-splash-glow"></div>
+  <div class="cys-splash-content">
+    <div class="cys-splash-mark"><span>⌁</span></div>
+    <div class="cys-splash-code">CYS101 // INIT</div>
+    <h1>CYS<span>101</span></h1>
+    <p>INTRODUCTION TO CYBERSECURITY ENGINEERING</p>
+    <div class="cys-progress">
+      <div id="cysProgressBar"></div>
+    </div>
+    <div class="cys-splash-status">
+      <span id="cysSplashStatus">INITIALIZING SECURITY ENVIRONMENT...</span>
+      <b id="cysSplashPercent">00%</b>
+    </div>
+    <div class="cys-terminal-lines">
+      <span id="sLine1">&gt; loading learning modules</span>
+      <span id="sLine2">&gt; verifying course data</span>
+      <span id="sLine3">&gt; initializing cyber journey</span>
+    </div>
+  </div>
+</section>
+
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<header class="topbar">
+  <button class="brand" onclick="home()"><span class="brand-icon">⌬</span><span>CYS<span>101</span></span></button>
+  <nav>
+    <button onclick="home()" data-en="Home" data-ar="الرئيسية">Home</button>
+    <button onclick="journey()" data-en="Journey" data-ar="الرحلة">Journey</button>
+    <button onclick="exam()" data-en="Exam Lab" data-ar="مختبر الامتحان">Exam Lab</button><button onclick="insights()" data-en="Student Intel" data-ar="ذكاء الطالب">Student Intel</button>
+  </nav>
+  <div class="actions">
+    <button class="ghost" id="lang" onclick="toggleLang()">العربية</button>
+    <button class="ghost" onclick="toggleTheme()">◐</button>
+  </div>
+</header>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="side-title" data-en="YOUR MISSION" data-ar="مهمتج">YOUR MISSION</div>
+    <div class="side-level" id="sideLevel">LEVEL 1</div>
+    <div class="side-xp"><span id="sideXP">0 XP</span><span id="sidePct">0%</span></div>
+    <div class="progress"><i id="sideBar"></i></div>
+    <div class="side-links">
+      <button onclick="home()">⌂ <span data-en="Dashboard" data-ar="لوحة التحكم">Dashboard</span></button>
+      <button onclick="journey()">◈ <span data-en="Cyber Journey" data-ar="رحلة الأمن">Cyber Journey</span></button>
+      <button onclick="exam()">⚔ <span data-en="Exam Lab" data-ar="مختبر الامتحان">Exam Lab</span></button><button onclick="insights()">📡 <span data-en="Student Intel" data-ar="ذكاء الطالب">Student Intel</span></button>
+    </div>
+    <div class="side-note">
+      <b data-en="Course source" data-ar="مصدر المادة">Course source</b>
+      <span>CYS101 • 2025/2026</span>
+      <small data-en="Built from the provided lectures and doctor question sheets." data-ar="مبنية على المحاضرات وملفات أسئلة الدكتور المرفقة.">Built from the provided lectures and doctor question sheets.</small>
+    </div>
+  </aside>
+  <main id="view"></main>
+</div>
+<button id="backFloat" class="back-float-v8" onclick="goBack()">← <span data-en="Back" data-ar="رجوع">Back</span></button><div id="toast" class="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
